@@ -1,4 +1,4 @@
 
-See the [Jupyter-Notebook](https://github.com/srharris91/OrrSommerfeld_Squire/blob/master/OrrSommerfeld_and_primitive/OrrSommerfeld_and_primitive.ipynb) to solve the eigenvalue equation Aq=\omega Bq and Aq=\alpha Bq
+See the [Jupyter-Notebook](https://github.com/srharris91/OrrSommerfeld_Squire/blob/master/OrrSommerfeld_and_primitive/OrrSommerfeld_and_primitive.ipynb) to solve the eigenvalue equation for Orr-Sommerfeld-Squire in primitive variables.
 
 See the [PSE c++](https://github.com/srharris91/OrrSommerfeld_Squire/blob/master/PSE/src/PSE.cpp) code to solve the PSE equations.  Check the documentation. [http://stanford.edu/~srharris/PSE/index](http://stanford.edu/~srharris/PSE/index)
